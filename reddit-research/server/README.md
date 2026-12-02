@@ -33,7 +33,14 @@ See [../INSTALL.md](../INSTALL.md). In short: make a venv here, `pip install -e 
 
 ## Fallback
 
-If Reddit ever blocks anonymous API access, use a headful Playwright reader (`channel="chrome"`):
-- read one page at a time, about 10 to 16 s apart
-- stop and ask the human to solve any "Prove your humanity" page
-- never use bot-detection evasion
+If Reddit ever blocks anonymous API access, use a headful Playwright reader (`channel="chrome"`, persistent profile). The Claude-in-Chrome extension blocks reddit.com, so it can't stand in.
+- Read one page at a time, about 10 to 16 s apart, never in parallel.
+- If a "Prove your humanity" page appears, stop, bring the visible browser window forward, and ask the human to solve it.
+- Never use bot-detection evasion flags.
+- Use rendered `www.reddit.com` pages. old.reddit needs a login, and the `.json` endpoints return 403 in the browser.
+
+The API path is also more complete: on the same thread it returned 35 comments where a Playwright scrape got 23.
+
+## Why the rules are strict
+
+A four-way parallel browser scrape once triggered Reddit's challenge page and got blocked. Hence one request at a time, a shared throttle, and a human solving any challenge instead of the agent working around it.
