@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "delegatto",
+  "owner": {
+    "name": "Delegatto Developer"
+  },
+  "description": "Skills recommended in Delegatto. Each one installs from its maker's own repository.",
+  "plugins": [
+    {
+      "name": "deeper-not-bigger",
+      "source": "./deeper-not-bigger",
+      "description": "Reworks a task the way a top practitioner would, without growing its scope. Based on Felix Rieseberg's depth prompt.",
+      "author": {
+        "name": "Delegatto Developer"
+      },
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "playwright-cli",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/microsoft/playwright-cli.git",
+        "path": "skills/playwright-cli",
+        "sha": "d699ce8a1bab86b75e25caf3c465b821b1ca24a1"
+      },
+      "description": "Drives a real browser to test and check web pages.",
+      "author": {
+        "name": "Microsoft"
+      },
+      "homepage": "https://github.com/microsoft/playwright-cli",
+      "license": "Apache-2.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "youtube-transcript",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/michalparkola/tapestry-skills.git",
+        "path": "youtube-transcript",
+        "sha": "80e1dc56df74d1cb849ad649c7ead9756e7929bb"
+      },
+      "description": "Gets a YouTube video's captions as plain text with yt-dlp. No API key.",
+      "author": {
+        "name": "Michal Parkola"
+      },
+      "homepage": "https://github.com/michalparkola/tapestry-skills",
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "remotion",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/remotion-dev/skills.git",
+        "path": "skills",
+        "sha": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a"
+      },
+      "description": "Makes videos from React code with Remotion.",
+      "author": {
+        "name": "Remotion"
+      },
+      "homepage": "https://github.com/remotion-dev/skills",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "selenium",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/LambdaTest/agent-skills.git",
+        "path": "selenium-skill",
+        "sha": "255b20e66d02f44c40c832b7712272ce76b9fd81"
+      },
+      "description": "Writes and fixes Selenium browser tests.",
+      "author": {
+        "name": "TestMu AI (LambdaTest)"
+      },
+      "homepage": "https://github.com/LambdaTest/agent-skills",
+      "license": "MIT",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
